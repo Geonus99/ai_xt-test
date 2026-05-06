@@ -1,0 +1,113 @@
+# ==========================================
+# 1. Environments & Virtual Environments
+# ==========================================
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+ch05_venv/
+
+# ==========================================
+# 2. Python & Build / Package Files
+# ==========================================
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller & Logs
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================
+# 3. Test & Coverage Reports
+# ==========================================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# ==========================================
+# 4. Framework & Tool Caches
+# ==========================================
+# Django & Flask
+*.mo
+*.pot
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+.webassets-cache
+
+# Others
+.scrapy
+docs/_build/
+.pybuilder/
+target/
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+.pdm-python
+.pdm-build/
+.pixi
+__pypackages__/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+tempCodeRunnerFile.py
+
+# ==========================================
+# 5. IDE & Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+.abstra/
+
+# ==========================================
+# 6. User Custom Settings (Project Specific)
+# ==========================================
+data/
+*.mp3
